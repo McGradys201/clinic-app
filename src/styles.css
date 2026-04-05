@@ -1,0 +1,8 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; }
+@keyframes pulse { 0%,100%{opacity:0.4} 50%{opacity:1} }
+button:hover { opacity: 0.92; }
+input:focus, textarea:focus {
+  border-color: #2471a3 !important;
+  box-shadow: 0 0 0 3px rgba(36,113,163,0.15);
+}
